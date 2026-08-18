@@ -1,0 +1,110 @@
+[
+  {
+    "name": "SA House of Cards",
+    "city": "San Antonio",
+    "url": "https://www.sahouseofcards.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Momintum Cards SA",
+    "city": "San Antonio",
+    "url": "https://momintumtx.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Hole in the Wall Hobbies SA",
+    "city": "San Antonio",
+    "url": "https://holeinthewallhobbies.com/pokemon-cards/",
+    "type": "inventory"
+  },
+  {
+    "name": "Champs Only SA",
+    "city": "San Antonio",
+    "url": "https://champsonly.gg/",
+    "type": "inventory"
+  },
+  {
+    "name": "Collectors Club TX",
+    "city": "San Antonio",
+    "url": "https://www.collectorsclubtx.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "ThePokeHive",
+    "city": "San Antonio",
+    "url": "https://www.thepokehive.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Card Traders of Austin",
+    "city": "Austin",
+    "url": "https://cardtradersaustin.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Mothership ATX Pokemon",
+    "city": "Austin",
+    "url": "https://mothershipatx.com/collections/pokemon-tcg",
+    "type": "inventory"
+  },
+  {
+    "name": "Pat's Games Austin",
+    "city": "Austin",
+    "url": "https://patsgames.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Pixelhaven Games Austin",
+    "city": "Austin",
+    "url": "https://atxpixelhaven.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Space Goblin Collectibles Austin",
+    "city": "Austin",
+    "url": "https://spacegoblincollectibles.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "OneStopTCG Dallas",
+    "city": "Dallas",
+    "url": "https://onestoptcg.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Common Ground Games Dallas",
+    "city": "Dallas",
+    "url": "https://www.boardgamesdallas.com/pages/tcgsingles",
+    "type": "inventory"
+  },
+  {
+    "name": "R.E.V. Collectibles Houston",
+    "city": "Houston",
+    "url": "https://www.revcollectibles.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Houston PokeCollectors",
+    "city": "Houston",
+    "url": "https://htxpokemoncollectors.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Victory Road Outpost Houston",
+    "city": "Houston",
+    "url": "https://www.victoryroadoutpost.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "Texas PokeMart (Holo Horse)",
+    "city": "Texas",
+    "url": "https://texaspokemart.com/",
+    "type": "inventory"
+  },
+  {
+    "name": "SpudsTCG",
+    "city": "Texas",
+    "url": "https://www.spudstcg.com/",
+    "type": "inventory"
+  }
+]

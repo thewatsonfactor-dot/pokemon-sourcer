@@ -1,0 +1,7 @@
+venv/
+exports/
+*.db
+__pycache__/
+.browser_state/
+*.xlsx
+.git/

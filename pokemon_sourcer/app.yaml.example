@@ -1,0 +1,15 @@
+runtime: python311
+entrypoint: gunicorn -b :$PORT -w 2 --timeout 120 web:app
+
+instance_class: F2
+
+env_variables:
+  ANTHROPIC_API_KEY: "REPLACE_ME"
+
+automatic_scaling:
+  min_instances: 0
+  max_instances: 2
+
+handlers:
+- url: /.*
+  script: auto
